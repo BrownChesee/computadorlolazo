@@ -21,6 +21,8 @@ func _on_timer_timeout():
 	numero += 1
 	tauntlist.shuffle()
 	taunt = tauntlist[0]
+	wrongtaunt1 = tauntlist[1]
+	wrongtaunt2 = tauntlist[2]
 	var tw = create_tween()
 	tw.set_parallel().set_trans(Tween.TRANS_ELASTIC
 	).set_ease(Tween.EASE_IN_OUT)

@@ -231,6 +231,7 @@ wait_time = 0.2
 autostart = true
 
 [node name="TextureRect" type="TextureRect" parent="."]
+layout_mode = 0
 offset_left = 40.0
 offset_top = 40.0
 offset_right = 552.0
