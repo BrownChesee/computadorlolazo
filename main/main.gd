@@ -1,6 +1,13 @@
 extends Node
 var cursor = 0
+
 var tiempo:float
+
+signal camara_izquierda 
+signal camara_derecha
+
+
+
 func _ready():
 	$GameOver.set_deferred("visible",false)
 	$GameOver/Label2.set_deferred("visible",false)
